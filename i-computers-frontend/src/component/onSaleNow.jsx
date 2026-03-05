@@ -1,9 +1,9 @@
 import ProductCard from "./productCard";
-import "./onSaleNow.css";
+
 
 export default function OnSaleNow() {
     return (
-        <div className="onSaleNow">
+        <div>
             <h1>On Sale Now</h1>
             <h1>hello janith</h1>
       <ProductCard
